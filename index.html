@@ -1489,21 +1489,12 @@ header.expanded{transform:none!important;position:fixed}
 [data-namespace="work"] section.section-01 .case-block:focus-visible:after{transform:scale(1)}
 [data-namespace="work"] section.section-01 .case-block:focus-visible .case-highlight{opacity:1;transform:translate(-50%,-50%) scale(1)}
 @media(hover:none){[data-namespace="work"] section.section-01 .case-block .case-highlight{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-.scene>footer{display:grid;justify-items:center;gap:24px;padding:0 18px 48px;color:var(--ink);text-align:center}
-.college{display:flex;align-items:center;gap:22px;text-align:left}
-.college svg{width:94px;height:auto;flex:none}
-.college p{font:normal 28px/1.18 var(--serif);letter-spacing:-.015em}
-.college span{display:block;margin-top:5px;font:normal 16px/1.45 Georgia,"Times New Roman",serif;letter-spacing:.015em;text-wrap:balance}
-.scene>footer a{display:inline-flex;align-items:center;gap:16px;color:var(--muted);font:italic 16px/1.5 Georgia,"Times New Roman",serif;letter-spacing:.02em}
-.scene>footer a::before,.scene>footer a::after{content:"";height:1px;width:46px;background:currentColor;opacity:.38}
-.scene>footer a:hover{color:var(--accent)}
-@media(max-width:500px){
- .college{flex-direction:column;text-align:center;gap:14px}
- .college svg{width:86px}
- .college p{font-size:24px}
- .college span{font-size:15px}
- .scene>footer{gap:18px;padding-bottom:34px}
-}
+.scene>footer{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,18px);padding:0 16px clamp(32px,5vw,48px);color:var(--ink);text-align:center}
+.scene>footer svg{width:clamp(52px,12vw,64px);height:auto;flex:none}
+.college p{font:600 clamp(15px,4.2vw,18px)/1.5 var(--serif);letter-spacing:.09em;text-wrap:balance}
+.college a{display:flex;align-items:center;gap:12px;margin-top:3px;color:var(--muted);font:italic clamp(13px,3vw,14px)/1.75 Georgia,"Times New Roman",serif;letter-spacing:.025em}
+.college a::before,.college a::after{content:"";height:1px;flex:1;background:currentColor;opacity:.32}
+.college a:hover{color:var(--accent)}
 .articles{padding:210px 0 110px}
 .articles .row{align-items:flex-start}
 .articles .lesson-head{margin:0 0 75px 30%}
@@ -2138,9 +2129,8 @@ header.expanded{transform:none!important;position:fixed}
       </div></div>
     </section>
   </main>
-  <footer lang="la">
-    <div class="college" title="首都师范大学历史学院">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"
+  <footer lang="zh-CN">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"
      fill="currentColor" role="img" aria-label="首都师范大学历史学院院徽">
   <title>首都师范大学历史学院院徽</title>
   <defs>
@@ -2209,9 +2199,10 @@ header.expanded{transform:none!important;position:fixed}
     <path d="M586 946V895H582L558 928H598"/>
   </g>
 </svg>
-      <p>Facultas Historiae<span>Universitas Paedagogica Urbis Principis</span></p>
+    <div class="college">
+      <p>首都师范大学历史学院</p>
+      <a href="#home" lang="la" title="由任济坤制作">Ren Jikun fecit</a>
     </div>
-    <a href="#home" title="由任济坤制作">Ren Jikun fecit</a>
   </footer>
 </div>
 <div class="light"><div class="light-inner"></div></div>
